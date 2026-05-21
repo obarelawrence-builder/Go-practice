@@ -26,4 +26,5 @@ func main() {
 	fmt.Println(node2.next.next.Data)
 	fmt.Println(node2.Data)
 	fmt.Println(node3.next.Data)
+	fmt.Println(node2.Data)
 }

@@ -33,3 +33,5 @@ func main() {
 	fmt.Println(FirstWord(""))
 	fmt.Println(FirstWord("      a   aws "))
 }
+
+
